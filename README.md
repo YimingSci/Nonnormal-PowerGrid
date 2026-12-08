@@ -2,10 +2,23 @@
 
 
 
-This repository contains code for performing non-normality analysis of power grids, along with the associated datasets.
+This repository contains code for performing nonnormality analysis of power grids, along with the associated datasets.
 
 For details on the methods and theoretical background, see Ref. [1].
 The workflow is built on the open-source MATLAB toolbox MATPOWER [2] for steady-state power flow calculations. All codes were tested on MATLAB R2024a.
+
+
+## Repository contents
+
+| Directory | Contents |
+|---|---|
+| [`Data`](Data) | Single-machine infinite-bus, two-machine, three-machine, IEEE 39-bus, and 3,809-bus European grid models, along with six additional grid cases. |
+| [`Nonnormal_analysis`](Nonnormal_analysis) | `Build_model.m` assembles the linearized state matrix and frequency projection. `Cal_nonnormal.m` computes the global nonnormality factor and nodal indices. `Cal_spearman.m` computes Spearman rank correlations between paired nodal quantities. |
+| [`Nodal_metrics`](Nodal_metrics) | Thirteen comparison metrics covering graph structure, inertia, damping, net power injection, electrical distance, and Jacobian mode shapes. |
+| [`Modal_analysis`](Modal_analysis) | Dominant-mode frequency components, oscillatory modal scores, participation factors, modal frequencies, and attribution of the initial frequency-deviation energy rate. |
+| [`Simulation`](Simulation) | A common time-domain solver for nonlinear swing networks and a separate driver for the European grid disturbance case. |
+| [`Synthetic_inertia_allocation`](Synthetic_inertia_allocation) | The original European case study comparing uniform and nonnormality-informed allocation under the same inertia budget. |
+
 
 ## Nonnormal Analysis Module
 This module contains the core implementation for non-normality analysis of power grid models. The main entry point is `Cal_nonnormal.m`, which computes the non-normality metrics based on the linearized system matrix `Build_model.m` and serves as the central routine of the analysis.
