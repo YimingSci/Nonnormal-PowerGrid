@@ -12,7 +12,7 @@ The workflow is built on the open-source MATLAB toolbox MATPOWER [2] for steady-
 
 | Directory | Contents |
 |---|---|
-| [`Data`](Data) | Single-machine infinite-bus (SMIB, 2 buses), two-machine (2 buses), three-machine (3 buses), IEEE 39-bus, and 3,809-bus European grid models, along with six additional grid cases (Iceland, 189 buses; South Korea, 193 buses; Australia, 503 buses; Texas, 2,000 buses; Great Britain, 2,224 buses; and Poland, 3,120 buses). |
+| [`Data`](Data) | Single-machine infinite-bus (SMIB), two-machine, three-machine, IEEE 39-bus, and 3,809-bus European grid models, along with six additional grid cases (Iceland, 189 buses; South Korea, 193 buses; Australia, 503 buses; Texas, 2,000 buses; Great Britain, 2,224 buses; and Poland, 3,120 buses). |
 | [`Nonnormal_analysis`](Nonnormal_analysis) | `Build_model.m` assembles the linearized state matrix and frequency projection. `Cal_nonnormal.m` computes the global nonnormality factor and nodal indices. `Cal_spearman.m` computes Spearman rank correlations between paired nodal quantities. |
 | [`Nodal_metrics`](Nodal_metrics) | Thirteen comparison metrics covering graph structure, inertia, damping, net power injection, electrical distance, and Jacobian mode shapes. |
 | [`Modal_analysis`](Modal_analysis) | Dominant-mode frequency components, oscillatory modal scores, participation factors, modal frequencies, and attribution of the initial frequency-deviation energy rate. |
