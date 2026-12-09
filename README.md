@@ -16,7 +16,7 @@ The workflow is built on the open-source MATLAB toolbox MATPOWER [2] for steady-
 | [`Nonnormal_analysis`](Nonnormal_analysis) | This module builds the linearized power-grid model (`Build_model.m`) and computes nonnormality indices (`Cal_nonnormal.m`). To examine the role of modal interactions in nonnormal dynamics, `Cal_modal_attribution.m` separates individual-mode and cross-mode contributions to the change of frequency-deviation energy. |
 | [`Nodal_metrics`](Nodal_metrics) | Thirteen comparison metrics covering graph structure, inertia, damping, net power injection, electrical distance, and Jacobian mode shapes. |
 | [`Modal_analysis`](Modal_analysis) | This module uses the system Jacobian to compute modal frequencies, dominant-mode frequency components, and participation factors. In power systems, these calculations are referred to as **modal analysis**. |
-| [`Simulation`](Simulation) | A common time-domain solver for nonlinear swing networks and a separate driver for the European grid disturbance case. |
+| [`Simulation`](Simulation) | Time-domain simulation of nonlinear power-grid frequency dynamics. |
 | [`Synthetic_inertia_allocation`](Synthetic_inertia_allocation) | The original European case study comparing uniform and nonnormality-informed allocation under the same inertia budget. |
 
 
