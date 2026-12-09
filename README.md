@@ -2,7 +2,7 @@
 
 MATLAB code and datasets for the analysis of nonnormal frequency dynamics in renewable-rich power grids, including nodal nonnormality, modal analysis, nonlinear frequency-response simulations, and synthetic inertia allocation.
 
-See the manuscript below for the methods and theoretical background. If you use this code or data, please cite:
+See the manuscript below for the methods and theoretical background. If you use this code or data, please cite [1]:
 
 - Y. Wang, A. N. Montanari, and A. E. Motter. *Nonnormal frequency dynamics in renewable-rich power grids*. Manuscript under review.
 
@@ -42,7 +42,7 @@ disp(deltaLambda)
 disp(table(busOrder, Ni))
 ```
 
-`deltaLambda` is the global nonnormality factor. Each entry of `Ni` corresponds to the bus at the same position in `busOrder`.
+Here, `deltaLambda` is the global nonnormality factor, and Ni(i) is the nodal nonnormality index for bus busOrder(i).
 
 
 
