@@ -20,6 +20,37 @@ The workflow is built on the open-source MATLAB toolbox MATPOWER [2] for steady-
 | [`Synthetic_inertia_allocation`](Synthetic_inertia_allocation) | Comparison of uniform and nonnormality-informed synthetic inertia allocation in the European grid under a fixed inertia budget. |
 
 
+## Quick start ##
+From the repository root, run the following in MATLAB to compute the global nonnormality factor and nodal nonnormality indices for a two-machine system.
+
+
+addpath('Data', 'Nonnormal_analysis', 'Nodal_metrics', ...
+        'Modal_analysis', 'Simulation');
+
+L = [1 -1; -1 1];
+[A, P, busOrder] = Build_model(L, [1; 2], [1; 1], [0.2; 1.0], []);
+
+Cw = (A.'*P + P*A)/2;
+Kplus = nnz(eig(full(Cw)) > 1e-12);
+[deltaLambda, Ni] = Cal_nonnormal(A, P, busOrder, Kplus);
+
+disp(table(busOrder, Ni))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Nonnormal Analysis Module
 This module contains the core implementation for non-normality analysis of power grid models. The main entry point is `Cal_nonnormal.m`, which computes the non-normality metrics based on the linearized system matrix `Build_model.m` and serves as the central routine of the analysis.
 
