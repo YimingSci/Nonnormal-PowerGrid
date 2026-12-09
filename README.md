@@ -55,7 +55,7 @@ Code [`Simulate_time_domain.m`](Simulation/Simulate_time_domain.m) integrates th
 
 ## European grid case
 
-The 3,809-bus European grid model represents generation conditions shortly before the 28 April 2025 Iberian blackout. By default, the simulation applies prescribed power losses in the Iberian Peninsula. This setup serves as a representative perturbation scenario for the dynamical simulations rather than an exact reconstruction of the real event. To explore other scenarios, users can customize the disturbance buses and power-loss magnitudes. [`europe_3809.mat`](https://github.com/YimingSci/Nonnormal-PowerGrid/blob/main/Data/europe_3809.mat)
+The 3,809-bus European grid model ([`europe_3809.mat`](https://github.com/YimingSci/Nonnormal-PowerGrid/blob/main/Data/europe_3809.mat)) represents generation conditions shortly before the 28 April 2025 Iberian blackout. By default, the simulation applies prescribed power losses in the Iberian Peninsula. This setup serves as a representative perturbation scenario for the dynamical simulations rather than an exact reconstruction of the real event. To explore other scenarios, users can customize the disturbance buses and power-loss magnitudes. 
 
 
 
