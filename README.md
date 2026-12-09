@@ -6,7 +6,7 @@ See the manuscript below for the methods and theoretical background. If you use 
 
 - Y. Wang, A. N. Montanari, and A. E. Motter. *Nonnormal frequency dynamics in renewable-rich power grids*. Manuscript under review.
 
-The code was tested with MATLAB R2024a. Workflows that use MATPOWER for steady-state power-flow calculations require MATPOWER 6.0 [2]. [Download MATPOWER](https://matpower.org/download/)
+The code was tested with MATLAB R2024a. Workflows that use MATPOWER for steady-state power-flow calculations require MATPOWER 6.0 [2]. [https://matpower.org/download/](https://matpower.org/download/)
 
 
 
