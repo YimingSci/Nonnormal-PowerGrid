@@ -17,7 +17,7 @@ The workflow is built on the open-source MATLAB toolbox MATPOWER [2] for steady-
 | [`Nodal_metrics`](Nodal_metrics) | Thirteen comparison metrics covering graph structure, inertia, damping, net power injection, electrical distance, and Jacobian mode shapes. |
 | [`Modal_analysis`](Modal_analysis) | This module uses the system Jacobian to compute modal frequencies, dominant-mode frequency components, and participation factors. In power systems, these calculations are referred to as **modal analysis**. |
 | [`Simulation`](Simulation) | Time-domain simulation of nonlinear power-grid frequency dynamics. |
-| [`Synthetic_inertia_allocation`](Synthetic_inertia_allocation) | The original European case study comparing uniform and nonnormality-informed allocation under the same inertia budget. |
+| [`Synthetic_inertia_allocation`](Synthetic_inertia_allocation) | Comparison of uniform and nonnormality-informed synthetic inertia allocation in the European grid under a fixed inertia budget. |
 
 
 ## Nonnormal Analysis Module
