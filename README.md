@@ -71,7 +71,7 @@ The simulation ([`Simulate_europe.m`](Simulation/Simulate_europe.m)) records gen
 
 <img src="https://github.com/user-attachments/assets/660a8785-0a82-43c3-9224-948f2e821d1d" width="1000" alt="Generation mixes in Portugal, Spain, and France and the configured power-loss locations in the European grid model">
 
-**Generation mix and disturbance setup.** (a–c) Generation mixes reported by the transmission system operators for Portugal, Spain, and France on 28 April 2025. (d) Bus locations and power-loss magnitudes specified in the simulation setup.
+**Generation mix and disturbance setup.** (a–c) Generation mixes reported by the transmission system operators for Portugal, Spain, and France on 28 April 2025 [3-4]. (d) Bus locations and power-loss magnitudes specified in the simulation setup [3].
 
 
 
