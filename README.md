@@ -52,11 +52,13 @@ Here, `deltaLambda` is the global nonnormality factor, and `Ni(i)` is the nodal 
 Code [`Simulate_time_domain.m`](Simulation/Simulate_time_domain.m) integrates the nonlinear swing equations for the SMIB, two-machine, three-machine, and IEEE 39-bus cases. Its header documents the model parameters, initial conditions, disturbances, and supported MATLAB solvers (`ode45` and `ode15s`).
 
 
-integrates the nonlinear swing equations used in the single-machine infinite-bus, two-machine, three-machine, and IEEE 39-bus examples. The function header documents the model parameters, initial conditions, disturbance inputs, and choice of MATLAB solver (`ode45` or `ode15s`).
 
 ## European grid case
 
-[`europe_3809.mat`](Data/europe_3809.mat) contains the 3,809-bus European grid model. Its operating point represents generation conditions around the 28 April 2025 Iberian blackout. The simulation examines the frequency response to prescribed power losses in the Iberian Peninsula.
+The 3,809-bus European grid model represents generation conditions shortly before the 28 April 2025 Iberian blackout. By default, the simulation applies prescribed power losses in the Iberian Peninsula. This setup serves as a representative perturbation scenario for the dynamical simulations rather than an exact reconstruction of the real event. To explore other scenarios, users can customize the disturbance buses and power-loss magnitudes. [`europe_3809.mat`](https://github.com/YimingSci/Nonnormal-PowerGrid/blob/main/Data/europe_3809.mat)
+
+
+
 
 ```matlab
 addpath('Simulation');
