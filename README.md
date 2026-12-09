@@ -1,11 +1,13 @@
 # Nonnormality analysis of the power grid
 
+MATLAB code and datasets for the analysis of nonnormal frequency dynamics in renewable-rich power grids, including nodal nonnormality, modal analysis, nonlinear frequency-response simulations, and synthetic inertia allocation.
 
+See the manuscript below for the methods and theoretical background. If you use this code or data, please cite:
 
-This repository contains code for performing nonnormality analysis of power grids, along with the associated datasets.
+- Y. Wang, A. N. Montanari, and A. E. Motter. *Nonnormal frequency dynamics in renewable-rich power grids*. Manuscript.
 
-For details on the methods and theoretical background, see Ref. [1].
-The workflow is built on the open-source MATLAB toolbox MATPOWER [2] for steady-state power flow calculations. All codes were tested on MATLAB R2024a.
+The code was tested with MATLAB R2024a. Workflows that use MATPOWER for steady-state power-flow calculations require MATPOWER 6.0 [2]. [Download MATPOWER](https://matpower.org/download/)
+
 
 
 ## Repository contents
