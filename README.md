@@ -90,8 +90,8 @@ This module enables exploration of targeted inertia placement strategies based o
 
 ## Dependency
 
-Several grid cases use the MATPOWER case format. Workflows that use MATPOWER for power-flow calculations require a separate installation of MATPOWER 6.0. The quick-start example run without MATPOWER. [MATPOWER reference](https://doi.org/10.1109/TPWRS.2010.2051168) · [Download MATPOWER](https://matpower.org/download/)
 
+Several grid cases follow the MATPOWER case format. Power-flow workflows using MATPOWER require a separate installation of MATPOWER 6.0 [2]; however, the quick-start example runs standalone without MATPOWER.
 
 The following codes were used for European simulations presented in Ref. [5]. If you use them
 in any future work, please provide proper credit by citing Ref. [5].
