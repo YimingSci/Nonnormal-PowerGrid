@@ -96,12 +96,6 @@ See the notices in the source files for licensing terms. The core nonnormality a
 
 
 
-L is the synchronizing Laplacian at the operating point. [Build_model.m](Nonnormal_analysis/Build_model.m) returns the state matrix A, the frequency-state projection P, and busOrder. The example counts the positive eigenvalues of Cw and passes that count to [Cal_nonnormal.m](Nonnormal_analysis/Cal_nonnormal.m) to evaluate the positive-mode sum used in the paper. Use busOrder to align Ni with other nodal metrics.
-
-[Simulate_time_domain.m](Simulation/Simulate_time_domain.m) integrates the nonlinear swing equations for the single-machine infinite-bus, two-machine, three-machine, and IEEE 39-bus cases. Its function header documents the model parameters, initial conditions, disturbance inputs, and choice of ode45 or ode15s.
-European grid case
-[europe_3809.mat](Data/europe_3809.mat) contains the 3,809-bus European grid model. Its operating point represents generation conditions around the 28 April 2025 Iberian blackout. The simulation applies prescribed power losses in the Iberian Peninsula and computes the resulting frequency response.
-
 
 
 
