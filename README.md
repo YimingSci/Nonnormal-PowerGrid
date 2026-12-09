@@ -77,9 +77,7 @@ The simulation ([`Simulate_europe.m`](Simulation/Simulate_europe.m)) records gen
 
 ## Synthetic inertia allocation
 
-[`Test_allocation.m`](Synthetic_inertia_allocation/Test_allocation.m) contains the original European case study comparing uniform and nonnormality-informed synthetic inertia allocation under a fixed budget. Uniform allocation divides the budget equally among eligible generators. Nonnormality-informed allocation distributes it in increments according to how much a trial addition at each generator reduces the targeted nodal nonnormality scores.
-
-The script expects the original data filename `EUR_2025.mat` and requires two case-study helper functions, `compute_sum_nonnormality_from_pant` and `run_time_domain_case`, which are absent from this distribution.
+The allocation study ([Test_allocation.m](Synthetic_inertia_allocation/Test_allocation.m)) uses the 3,809-bus European grid model ([europe_3809.mat](Data/europe_3809.mat)) to compare two strategies under the same synthetic inertia budget. Uniform allocation divides the budget equally among eligible generators. Nonnormality-informed allocation distributes the budget in steps, weighting each generator by the reduction in the targeted nodal nonnormality scores from a trial inertia addition.
 
 ## Software credits
 
