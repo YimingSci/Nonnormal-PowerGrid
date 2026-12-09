@@ -13,7 +13,7 @@ The workflow is built on the open-source MATLAB toolbox MATPOWER [2] for steady-
 | Directory | Contents |
 |---|---|
 | [`Data`](Data) | Single-machine infinite-bus (SMIB), two-machine, three-machine, IEEE 39-bus, and 3,809-bus **European** grid models, along with six additional grid cases ( **Iceland**, 189 buses; **South Korea**, 193 buses; **Australia**, 503 buses; **Texas**, 2,000 buses; **Great Britain**, 2,224 buses; and **Poland**, 3,120 buses). |
-| [`Nonnormal_analysis`](Nonnormal_analysis) | This module builds the linearized power-grid model (Build_model.m) and computes nonnormality indices (Cal_nonnormal.m). To examine the role of modal interactions in nonnormal dynamics, Cal_modal_attribution.m separates individual-mode and cross-mode contributions to the change of frequency-deviation energy. |
+| [`Nonnormal_analysis`](Nonnormal_analysis) | This module builds the linearized power-grid model (`Build_model.m`) and computes nonnormality indices (`Cal_nonnormal.m`). To examine the role of modal interactions in nonnormal dynamics, `Cal_modal_attribution.m` separates individual-mode and cross-mode contributions to the change of frequency-deviation energy. |
 | [`Nodal_metrics`](Nodal_metrics) | Thirteen comparison metrics covering graph structure, inertia, damping, net power injection, electrical distance, and Jacobian mode shapes. |
 | [`Modal_analysis`](Modal_analysis) | Dominant-mode frequency components, oscillatory modal scores, participation factors, modal frequencies, and attribution of the initial frequency-deviation energy rate. |
 | [`Simulation`](Simulation) | A common time-domain solver for nonlinear swing networks and a separate driver for the European grid disturbance case. |
