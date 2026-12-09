@@ -42,7 +42,7 @@ disp(deltaLambda)
 disp(table(busOrder, Ni))
 ```
 
-Here, `deltaLambda` is the global nonnormality factor, and Ni(i) is the nodal nonnormality index for bus busOrder(i).
+Here, `deltaLambda` is the global nonnormality factor, and `Ni(i)` is the nodal nonnormality index for bus `busOrder(i)`.
 
 
 
