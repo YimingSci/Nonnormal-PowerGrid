@@ -44,7 +44,6 @@ disp(table(busOrder, Ni))
 
 Here, `deltaLambda` is the global nonnormality factor, and `Ni(i)` is the nodal nonnormality index for bus `busOrder(i)`.
 
-The code [`Simulate_time_domain.m`](Simulation/Simulate_time_domain.m) integrates the nonlinear swing equations for the SMIB, two-machine, three-machine, and IEEE 39-bus cases. Its header documents the model parameters, initial conditions, disturbances, and supported MATLAB solvers (`ode45` and `ode15s`).
 
 
 
@@ -81,7 +80,7 @@ result = Simulate_europe();
 
 
 
-## Synthetic inertia allocation
+## Synthetic Inertia Allocation
 
 This module implements a nonnormality-informed framework for synthetic inertia allocation in power grids. It provides tools ([Test_allocation.m](Synthetic_inertia_allocation/Test_allocation.m)) to evaluate how redistributing inertia across generators affects system-level non-normality and transient frequency response. The main workflow supports allocating inertia to selected generators (either individually or in groups) and quantifying the resulting change in non-normality metrics. 
 
