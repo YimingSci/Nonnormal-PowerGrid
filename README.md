@@ -60,6 +60,14 @@ result = Simulate_europe();
 
 [`Simulate_europe.m`](Simulation/Simulate_europe.m) returns 5 seconds of generator angular-frequency deviations and phase angles. The `Applied` column in `result.disturbance` identifies which configured power losses were applied in the simulation.
 
+
+
+<img src="https://github.com/user-attachments/assets/660a8785-0a82-43c3-9224-948f2e821d1d" width="1000" alt="Generation mixes in Portugal, Spain, and France and the configured power-loss locations in the European grid model">
+
+**Generation mix and disturbance setup.** (a–c) Generation mixes reported by the transmission system operators for Portugal, Spain, and France on 28 April 2025. (d) Bus locations and power-loss magnitudes specified in the simulation setup.
+
+
+
 ## Synthetic inertia allocation
 
 [`Test_allocation.m`](Synthetic_inertia_allocation/Test_allocation.m) contains the original European case study comparing uniform and nonnormality-informed synthetic inertia allocation under a fixed budget. Uniform allocation divides the budget equally among eligible generators. Nonnormality-informed allocation distributes it in increments according to how much a trial addition at each generator reduces the targeted nodal nonnormality scores.
