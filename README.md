@@ -20,10 +20,6 @@ The workflow is built on the open-source MATLAB toolbox MATPOWER [2] for steady-
 | [`Synthetic_inertia_allocation`](Synthetic_inertia_allocation) | Comparison of uniform and nonnormality-informed synthetic inertia allocation in the European grid under a fixed inertia budget. |
 
 
-## Quick start ##
-From the repository root, run the following in MATLAB to compute the global nonnormality factor and nodal nonnormality indices for a two-machine system.
-
-
 ## Quick start
 
 Run this example from the repository root in MATLAB to compute the global nonnormality factor and nodal indices for a two-machine system.
@@ -45,6 +41,45 @@ disp(table(busOrder, Ni))
 ```
 
 `deltaLambda` is the global nonnormality factor. Each entry of `Ni` corresponds to the bus at the same position in `busOrder`.
+
+
+
+
+## Time-domain simulation
+
+[`Simulate_time_domain.m`](Simulation/Simulate_time_domain.m) integrates the nonlinear swing equations used in the single-machine infinite-bus, two-machine, three-machine, and IEEE 39-bus examples. The function header documents the model parameters, initial conditions, disturbance inputs, and choice of MATLAB solver (`ode45` or `ode15s`).
+
+## European grid case
+
+[`europe_3809.mat`](Data/europe_3809.mat) contains the 3,809-bus European grid model. Its operating point represents generation conditions around the 28 April 2025 Iberian blackout. The simulation examines the frequency response to prescribed power losses in the Iberian Peninsula.
+
+```matlab
+addpath('Simulation');
+result = Simulate_europe();
+```
+
+[`Simulate_europe.m`](Simulation/Simulate_europe.m) returns 5 seconds of generator angular-frequency deviations and phase angles. The `Applied` column in `result.disturbance` identifies which configured power losses were applied in the simulation.
+
+## Synthetic inertia allocation
+
+[`Test_allocation.m`](Synthetic_inertia_allocation/Test_allocation.m) contains the original European case study comparing uniform and nonnormality-informed synthetic inertia allocation under a fixed budget. Uniform allocation divides the budget equally among eligible generators. Nonnormality-informed allocation distributes it in increments according to how much a trial addition at each generator reduces the targeted nodal nonnormality scores.
+
+The script expects the original data filename `EUR_2025.mat` and requires two case-study helper functions, `compute_sum_nonnormality_from_pant` and `run_time_domain_case`, which are absent from this distribution.
+
+## Software credits
+
+Several grid cases use the [MATPOWER case format](https://doi.org/10.1109/TPWRS.2010.2051168). Workflows that call MATPOWER require a separate installation. The quick-start example and `Simulate_europe.m` run without MATPOWER.
+
+The European simulation uses [`NRsolver.m`](Simulation/Dependency/NRsolver.m) for Newton–Raphson power flow and [`Radau5.m`](Simulation/Dependency/Radau5.m) for Radau IIA time integration. If you use these routines, please also cite [Tyloo, Pagnier, and Jacquod (2019)](https://doi.org/10.1126/sciadv.aaw8359).
+
+## Citation and license
+
+If you use this code or data, please cite Y. Wang, A. N. Montanari, and A. E. Motter, *Nonnormal frequency dynamics in renewable-rich power grids*.
+
+See the notices in the source files for licensing terms. The core nonnormality analysis files and the European simulation specify the GNU General Public License, version 2 or later.
+
+
+
 
 
 
