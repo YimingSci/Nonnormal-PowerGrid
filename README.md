@@ -49,7 +49,10 @@ Here, `deltaLambda` is the global nonnormality factor, and `Ni(i)` is the nodal 
 
 ## Time-domain simulation
 
-[`Simulate_time_domain.m`](Simulation/Simulate_time_domain.m) integrates the nonlinear swing equations used in the single-machine infinite-bus, two-machine, three-machine, and IEEE 39-bus examples. The function header documents the model parameters, initial conditions, disturbance inputs, and choice of MATLAB solver (`ode45` or `ode15s`).
+Code [`Simulate_time_domain.m`](Simulation/Simulate_time_domain.m) integrates the nonlinear swing equations for the SMIB, two-machine, three-machine, and IEEE 39-bus cases. Its header documents the model parameters, initial conditions, disturbances, and supported MATLAB solvers (`ode45` and `ode15s`).
+
+
+integrates the nonlinear swing equations used in the single-machine infinite-bus, two-machine, three-machine, and IEEE 39-bus examples. The function header documents the model parameters, initial conditions, disturbance inputs, and choice of MATLAB solver (`ode45` or `ode15s`).
 
 ## European grid case
 
