@@ -55,9 +55,9 @@ Code [`Simulate_time_domain.m`](Simulation/Simulate_time_domain.m) integrates th
 
 ## European grid case
 
-The 3,809-bus European grid model ([`europe_3809.mat`](https://github.com/YimingSci/Nonnormal-PowerGrid/blob/main/Data/europe_3809.mat)) represents generation conditions shortly before the 28 April 2025 Iberian blackout. By default, the simulation applies prescribed power losses in the Iberian Peninsula. This setup serves as a representative perturbation scenario for the dynamical simulations rather than an exact reconstruction of the real event. To explore other scenarios, users can customize the disturbance buses and power-loss magnitudes. 
+The 3,809-bus European grid model ([`europe_3809.mat`](https://github.com/YimingSci/Nonnormal-PowerGrid/blob/main/Data/europe_3809.mat)) represents generation conditions shortly before the 28 April 2025 Iberian blackout. By default, the simulation applies prescribed power losses in the Iberian Peninsula. **This setup serves as a representative perturbation scenario for the dynamical simulations rather than an exact reconstruction of the real event.** To explore other scenarios, users can customize the disturbance buses and power-loss magnitudes. 
 
-
+To run the European grid simulation, enter the following commands in MATLAB from the repository root.
 
 
 ```matlab
@@ -65,7 +65,7 @@ addpath('Simulation');
 result = Simulate_europe();
 ```
 
-[`Simulate_europe.m`](Simulation/Simulate_europe.m) returns 5 seconds of generator angular-frequency deviations and phase angles. The `Applied` column in `result.disturbance` identifies which configured power losses were applied in the simulation.
+The simulation ([`Simulate_europe.m`](Simulation/Simulate_europe.m)) records generator angular-frequency deviations and phase angles every 0.01 s over 5 s. The `Applied` column in `result.disturbance` indicates which configured power losses were applied.
 
 
 
