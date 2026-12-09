@@ -4,7 +4,7 @@ MATLAB code and datasets for the analysis of nonnormal frequency dynamics in ren
 
 See the manuscript below for the methods and theoretical background. If you use this code or data, please cite:
 
-- Y. Wang, A. N. Montanari, and A. E. Motter. *Nonnormal frequency dynamics in renewable-rich power grids*. Manuscript.
+- Y. Wang, A. N. Montanari, and A. E. Motter. *Nonnormal frequency dynamics in renewable-rich power grids*. Manuscript under review.
 
 The code was tested with MATLAB R2024a. Workflows that use MATPOWER for steady-state power-flow calculations require MATPOWER 6.0 [2]. [Download MATPOWER](https://matpower.org/download/)
 
