@@ -79,12 +79,12 @@ result = Simulate_europe();
 ```
 
 
-
 ## Synthetic Inertia Allocation
 
-This module implements a nonnormality-informed framework for synthetic inertia allocation in power grids. It provides tools ([Test_allocation.m](Synthetic_inertia_allocation/Test_allocation.m)) to evaluate how redistributing inertia across generators affects system-level non-normality and transient frequency response. The main workflow supports allocating inertia to selected generators (either individually or in groups) and quantifying the resulting change in non-normality metrics. 
+This module implements a nonnormality-informed framework for synthetic inertia allocation in power grids. The main entry point, [`Test_allocation.m`](Synthetic_inertia_allocation/Test_allocation.m), evaluates how the spatial distribution of inertia across generators affects global nonnormality and transient frequency response. The workflow supports inertia allocation to selected generators (either individually or in groups) and quantifies the resulting changes in nonnormality metrics.
 
-This module enables exploration of targeted inertia placement strategies based on nonnormality, offering a more efficient alternative to uniform allocation.
+This module enables the exploration of targeted inertia allocation strategies informed by nonnormality, offering a potentially more efficient alternative to uniform allocation.
+
 
 
 
