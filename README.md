@@ -24,7 +24,7 @@ The code was tested with MATLAB R2024a. Workflows that use MATPOWER for steady-s
 
 ## Quick start
 
-Run this example from the repository root in MATLAB to compute the global nonnormality factor and nodal indices for a two-machine system.
+Run this example in MATLAB from the repository root to quantify nonnormality in a toy system.
 
 ```matlab
 addpath('Nonnormal_analysis');
