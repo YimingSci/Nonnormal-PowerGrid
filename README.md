@@ -61,14 +61,15 @@ To construct a representative system state, the file ([`europe_3809.mat`](https:
 
 
 ## Nonnormal Analysis Module
-This module contains the core implementation for non-normality analysis of power grid models. The main entry point is `Cal_nonnormal.m`, which computes the non-normality metrics based on the linearized system matrix `Build_model.m` and serves as the central routine of the analysis.
+This module contains the core implementation for nonnormality analysis of power-grid models. The main entry point is `Cal_nonnormal.m`, which computes the nonnormality metrics based on the linearized system matrix constructed by `Build_model.m`.
 
-Supporting scripts are included for model construction and numerical routines. These files help ensure stable and efficient computation, especially for large-scale power systems.
-
+Additional supporting files provide routines for model construction and numerical computations, facilitating stable and efficient analysis, particularly for large-scale power systems.
 
 
 ## European Grid Simulation
-By default, the simulation ([`Simulate_europe.m`](Simulation/Simulate_europe.m)) applies prescribed power losses in the Iberian Peninsula. *This setup serves as a representative perturbation scenario for the dynamical simulations rather than an exact reconstruction of the real event.* To explore other scenarios, users can customize the disturbance buses and power-loss magnitudes. The simulation ([`Simulate_europe.m`](Simulation/Simulate_europe.m)) records generator angular-frequency deviations and phase angles every 0.01 s over 5 s. The `Applied` column in `result.disturbance` indicates which configured power losses were applied.
+By default, the simulation ([`Simulate_europe.m`](Simulation/Simulate_europe.m)) applies prescribed power losses in the Iberian Peninsula. *This setup serves as a representative disturbance scenario rather than an exact reconstruction of the actual blackout event.* Users can customize the disturbance buses and power-loss magnitudes to explore other scenarios.
+
+The simulation records generator angular-frequency deviations and phase angles at 0.01 s intervals over a 5 s period. The `Applied` column in `result.disturbance` indicates which of the prescribed power losses were successfully applied.
 
 To run the European grid simulation, enter the following commands in MATLAB from the repository root.
 
