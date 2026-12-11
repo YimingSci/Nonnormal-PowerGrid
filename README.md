@@ -1,6 +1,6 @@
 # Nonnormality analysis of the power grid
 
-MATLAB code and datasets for the analysis of nonnormal frequency dynamics in renewable-rich power grids, including nodal nonnormality, modal analysis, nonlinear frequency-response simulations, and synthetic inertia allocation.
+MATLAB code and datasets for the analysis of nonnormal frequency dynamics in renewable-rich power grids, including nonnormality analysis, modal analysis, nonlinear simulations, and synthetic inertia allocation.
 
 See the manuscript below for the methods and theoretical background. If you use this code or data, please cite [1]:
 
@@ -15,7 +15,7 @@ The code was tested with MATLAB R2024a. Workflows that use MATPOWER for steady-s
 | Directory | Contents |
 |---|---|
 | [`Data`](Data) | Single-machine infinite-bus (SMIB), two-machine, three-machine, IEEE 39-bus, and 3,809-bus **European** grid models, along with six additional grid cases ( **Iceland**, 189 buses; **South Korea**, 193 buses; **Australia**, 503 buses; **Texas**, 2,000 buses; **Great Britain**, 2,224 buses; and **Poland**, 3,120 buses). |
-| [`Nonnormal_analysis`](Nonnormal_analysis) | This module builds the linearized power-grid model (`Build_model.m`) and computes nonnormality indices (`Cal_nonnormal.m`). To examine the role of modal interactions in nonnormal dynamics, `Cal_modal_attribution.m` separates individual-mode and cross-mode contributions to the change of frequency-deviation energy. |
+| [`Nonnormal_analysis`](Nonnormal_analysis) | This module builds the linearized power-grid model (`Build_model.m`) and computes nonnormality indices (`Cal_nonnormal.m`). To examine the role of modal interactions in nonnormal dynamics, Code `Cal_modal_attribution.m` separates individual-mode and cross-mode contributions to the change of frequency-deviation energy. |
 | [`Nodal_metrics`](Nodal_metrics) | Thirteen comparison metrics covering graph structure, inertia, damping, net power injection, electrical distance, and Jacobian mode shapes. |
 | [`Modal_analysis`](Modal_analysis) | This module uses the system Jacobian to compute modal frequencies, dominant-mode frequency components, and participation factors. In power systems, these calculations are referred to as **modal analysis**. |
 | [`Simulation`](Simulation) | Time-domain simulation of nonlinear power-grid frequency dynamics. |
