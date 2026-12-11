@@ -81,7 +81,7 @@ result = Simulate_europe();
 
 ## Synthetic Inertia Allocation
 
-This module implements a nonnormality-informed framework for synthetic inertia allocation in power grids. The main entry point, [`Test_allocation.m`](Synthetic_inertia_allocation/Test_allocation.m), evaluates how the spatial distribution of inertia across generators affects global nonnormality and transient frequency response. The workflow supports inertia allocation to selected generators (either individually or in groups) and quantifies the resulting changes in nonnormality metrics.
+This module implements a nonnormality-informed framework for synthetic inertia allocation in power grids. The main tool [`Test_allocation.m`](Synthetic_inertia_allocation/Test_allocation.m), evaluates how the spatial distribution of inertia across generators affects  nonnormality and transient frequency response. The workflow supports inertia allocation to selected generators (either individually or in groups) and quantifies the resulting changes in nonnormality metrics.
 
 This module enables the exploration of targeted inertia allocation strategies informed by nonnormality, offering a potentially more efficient alternative to uniform allocation.
 
@@ -91,13 +91,16 @@ This module enables the exploration of targeted inertia allocation strategies in
 ## Dependency
 
 
-Several grid cases follow the MATPOWER case format. Power-flow workflows using MATPOWER require a separate installation of MATPOWER 6.0 [2]; however, the quick-start example runs standalone without MATPOWER.
+Several grid cases follow the MATPOWER case format. Power-flow workflows that rely on MATPOWER require a separate installation of MATPOWER 6.0 [2]. The quick-start example, however, runs independently of MATPOWER.
+
 
 The following codes were used for European simulations presented in Ref. [5]. If you use them
 in any future work, please provide proper credit by citing Ref. [5].
 
 - [`NRsolver.m`](Simulation/Dependency/NRsolver.m) : Solves power flow equations using the Newton-Raphson method.
 - [`Radau5.m`](Simulation/Dependency/Radau5.m)   : Integrates stiff differential equations using the Radau IIA method.
+
+
 
 These scripts are included here with attribution for reproducibility and completeness.
 
